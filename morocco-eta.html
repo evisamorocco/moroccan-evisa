@@ -966,7 +966,23 @@
       .morocco-disqus-section { padding: 24px 12px; }
       .morocco-disqus-panel { border-radius: 12px; }
     }
-  </style>
+  
+/* Coastal editorial gallery — scoped to beach section only */
+.eta-beaches{background:linear-gradient(180deg,#fff 0%,#faf4eb 100%);padding:clamp(24px,4vw,48px) 0}
+.eta-coastal-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,42px);align-items:start}
+.eta-coastal-gallery .eta-beach{margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:transparent;min-width:0;position:relative}
+.eta-coastal-gallery .eta-beach picture{display:block;width:100%;max-width:none;margin:0;overflow:hidden;border-radius:22px 22px 5px 5px;background:#f2e5d4;aspect-ratio:16/9}
+.eta-coastal-gallery .eta-beach img{width:100%;height:100%;object-fit:cover;border:0;border-radius:0;transition:transform .35s ease}
+.eta-coastal-gallery .eta-beach:hover img{transform:scale(1.025)}
+.eta-beach-copy{position:relative;margin:-24px 18px 0;padding:clamp(16px,2.5vw,30px);background:#fff;border-bottom:3px solid var(--tan-bar);border-radius:5px 5px 14px 14px;box-shadow:0 8px 24px #1a1d2010;min-width:0}
+.eta-beach-copy h2{border:0;border-left:4px solid var(--crimson);padding:0 0 0 12px;margin:0 0 14px;text-wrap:balance}
+.eta-beach-copy p{margin:0 0 12px}.eta-beach-copy p:last-child{margin:0}
+@media(min-width:901px){.eta-coastal-gallery .eta-beach:nth-child(even){margin-top:30px}}
+@media(max-width:900px){.eta-coastal-gallery{grid-template-columns:minmax(0,1fr);gap:26px}.eta-beach-copy{margin:-18px 12px 0}}
+@media(max-width:480px){.eta-coastal-gallery .eta-beach picture{border-radius:14px 14px 4px 4px}.eta-beach-copy{margin:-12px 7px 0;padding:15px}.eta-beach-copy h2{padding-left:9px}}
+@media(prefers-reduced-motion:reduce){.eta-coastal-gallery .eta-beach img{transition:none}}
+</style>
+<style>.eta-page .lead-intro+.lead-intro{margin-top:12px}.eta-page .inner-page-banner a{color:#fff;text-decoration:underline}.eta-info{padding:clamp(24px,4vw,48px) 0}.eta-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;align-items:start}.eta-eligibility{background:#faf4eb;border-left:4px solid #c60c31;padding:clamp(16px,2.5vw,28px);border-radius:8px}.eta-eligibility ul{padding:0;list-style:none;display:grid;gap:9px}.eta-eligibility li{background:white;border:1px solid #e4d2b8;border-radius:6px;padding:10px 14px;font-weight:700}.eta-documents{padding:clamp(16px,2.5vw,28px);border:1px solid #e4d2b8;border-radius:8px}.eta-documents ul{padding-left:22px}.eta-documents li{padding:9px 0;border-bottom:1px solid #e4d2b8}.eta-documents li:last-child{border:0}.eta-documents li::marker{color:#c60c31}.eta-beaches{background:#fbf6ee;padding:24px 0 40px}.eta-beaches>.container-inner>p{margin:0 0 24px}.eta-beach{background:white;border:1px solid #e4d2b8;border-radius:12px;padding:clamp(14px,2.5vw,28px);margin-bottom:24px;box-shadow:0 6px 20px #1a1d200a}.eta-beach:last-child{margin-bottom:0}.eta-beach-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(16px,3vw,36px);align-items:center}.eta-beach:nth-of-type(even) .eta-beach-body{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.eta-beach:nth-of-type(even) picture{order:2}.eta-beach picture{display:block;min-width:0}.eta-beach img{width:100%;height:auto;border-radius:8px}.eta-beach-body p:first-child{margin-top:0}.eta-beach-body p:last-child{margin-bottom:0}.eta-disclaimer{padding:18px 0;background:#fff}.eta-disclaimer p{margin:0;padding:14px 18px;border-left:3px solid #c60c31;background:#faf4eb}@media(max-width:900px){.eta-grid,.eta-beach-body,.eta-beach:nth-of-type(even) .eta-beach-body{grid-template-columns:minmax(0,1fr)}.eta-beach:nth-of-type(even) picture{order:0}.eta-beach picture{width:100%;max-width:600px;margin:auto}}</style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -1004,33 +1020,7 @@
       </div>
     </header>
 
-    <main id="main-content">
-      <article>
-        <section class="inner-page-banner">
-          <div class="container-inner">
-            <div class="inner-banner-copy">
-              <h1>Morocco Electronic Travel Authorisation (eTA)</h1>
-              <p class="lead-intro">The Morocco Electronic Travel Authorisation—known officially in French administration as Autorisation Électronique de Voyage au Maroc (AEVM)—provides pre-boarding digital clearance for citizens of designated partner countries.</p>
-            </div>
-          </div>
-        </section>
-
-      <section class="content-section">
-        <div class="container-inner content-clearfix">
-          <div class="section-card-box">
-            <h2>Distinguishing the Morocco eTA / AEVM from the Online Morocco eVisa</h2>
-            <picture class="wrapped-image">
-              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Hassan_Tower_Columns_Rabat_Nov25_A7CR_08839.jpg/960px-Hassan_Tower_Columns_Rabat_Nov25_A7CR_08839.jpg" alt="Carved stone columns and red sandstone tower at the Hassan Tower complex in Rabat" title="Stone colonnade and Hassan Tower in Rabat" width="450" height="255" class="img-design" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-            </picture>
-            <div class="section-copy-wrap">
-              <p>Determining whether to request an Electronic Travel Authorisation (eTA / AEVM) or a Morocco eVisa depends on your citizenship and bilateral Moroccan travel rules. Travellers can <a href="https://moroccan-visa.com/morocco-eta/" target="_blank" rel="noopener noreferrer" class="editorial-link">get fast Morocco eTA</a> online ahead of their Moroccan departure.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      </article>
-    </main>
+    <main id="main-content"><article class="eta-page"><section class="inner-page-banner"><div class="container-inner"><div class="inner-banner-copy"><h1>Morocco Electronic Travel Authorisation (eTA)</h1><p class="lead-intro">If you are planning a trip to Morocco before packing, make sure to learn about your travel authorization. Depending on your nationality, maybe you <strong><a href="https://moroccan-visa.com/morocco-eta/" target="_blank" rel="noopener noreferrer">need an ETA before travelling to Morocco</a></strong>.</p><p class="lead-intro">If you hear about the eta first time, then no need to worry about that. Let&#x27;s take a closer look at who needs it and what important things you should know.</p></div></div></section><section class="eta-info"><div class="container-inner eta-grid"><div class="eta-eligibility"><h2>Who can apply for a Morocco eTA</h2><p>Citizens from the following countries can apply for a Morocco eTA:</p><ul><li>Ecuador</li><li>Ghana</li><li>Guinea</li></ul></div><div class="eta-documents"><h2>Documents you will need for a Morocco eTA</h2><p>After confirming that you are eligible for a Morocco eTA, your next step is to keep all your important documents ready. Here are the documents that are required at the time of application:</p><ul><li><strong>Passport biodata page</strong> - Upload a clear scan of your passport’s biodata page that shows your personal information and MRZ code.</li><li><strong>Recent photo</strong> - A clear recent photo taken against a plain background that has no glare.</li><li><strong>Residence proof</strong> - This can be a residence permit, national ID card and sticker visa.</li></ul></div></div></section><section class="eta-beaches"><div class="container-inner"><p>Now we have covered all the details related to eTA, it’s time to turn attention towards Morocco&#x27;s beautiful coastlines. You will find many beautiful spots along Morocco&#x27;s coastlines. Here are some beaches you should definitely visit during your stay in Morocco.</p><div class="eta-coastal-gallery"><article class="eta-beach"><picture><source srcset="https://moroccan-visa.com/images/golden-sandy-beach-along-agadirs-coastline.webp" type="image/webp"><img src="https://moroccan-visa.com/images/golden-sandy-beach-along-agadirs-coastline.jpg" alt="Golden sandy beach along Agadir&#x27;s coastline" title="Golden sandy beach along Agadir&#x27;s coastline" width="1538" height="1023" fetchpriority="high" loading="eager" decoding="async"></picture><div class="eta-beach-copy"><h2>Agadir Beach</h2><p>Agadir is one of the most famous seaside destinations of Morocco. Here you will find a long stretch of sand, a waterfront promenade and nearby cafes and restaurants. Travellers can enjoy sunbathing and different water activities.</p><p>This beach is also a convenient option for families who want to experience the comfortable city facilities with a seaside holiday.</p></div></article><article class="eta-beach"><picture><source srcset="https://moroccan-visa.com/images/blue-boats-at-taghazout-beach.webp" type="image/webp"><img src="https://moroccan-visa.com/images/blue-boats-at-taghazout-beach.jpg" alt="Blue boats at Taghazout beach" title="Blue boats at Taghazout beach" width="1448" height="1086" loading="lazy" decoding="async"></picture><div class="eta-beach-copy"><h2>Taghazout Beach</h2><p>It is a small coastal village in the north of Agadir that is very popular among surfers from around the world. Its beaches are known for Atlantic Ocean waves and surf schools.</p><p>If you are a beginner in surfing, you can also take surf lessons here, while experienced surfers can explore the nearby surf spots. After spending time in the water, you can relax at the village’s cafes and enjoy beautiful oceanic views.</p></div></article><article class="eta-beach"><picture><source srcset="https://moroccan-visa.com/images/people-enjoying-the-beach-in-essaouira.webp" type="image/webp"><img src="https://moroccan-visa.com/images/people-enjoying-the-beach-in-essaouira.jpg" alt="People enjoying the beach in Essaouira" title="People enjoying the beach in Essaouira" width="1448" height="1086" loading="lazy" decoding="async"></picture><div class="eta-beach-copy"><h2>Essaouira Beach</h2><p>It is a beautiful coastal spot that is situated near the historic Medina. This beach is known for its wide sandy shorelines and strong coastal winds because of this, it is popular among windsurfing and Kitesurfing lovers.</p><p>Travellers can enjoy a long walk and discover the nearby fishing harbour. If you want to spend a peaceful day by the sea, keep in mind that strong winds can make swimming and sunbathing a little uncomfortable.</p></div></article><article class="eta-beach"><picture><source srcset="https://moroccan-visa.com/images/natural-rock-arch-at-legzira-beach.webp" type="image/webp"><img src="https://moroccan-visa.com/images/natural-rock-arch-at-legzira-beach.jpg" alt="Natural rock arch at Legzira Beach" title="Natural rock arch at Legzira Beach" width="1600" height="887" loading="lazy" decoding="async"></picture><div class="eta-beach-copy"><h2>Legzira Beach</h2><p>Legzira beach is located near Sidi Ifni on the Atlantic coast. It is famous for its natural rock arch formations. The combination of reddish rocks, golden sand and blue oceans makes it a perfect place for photography. Visitors can walk along the beach to enjoy the beautiful coastal view.</p><p>This view looks more amazing at sunset when the colours of the landscape look even more attractive. Make sure to check the tide conditions before walking near the rock arches.</p></div></article></div></div></section><aside class="eta-disclaimer"><div class="container-inner"><p><strong>Content Disclaimer:</strong> This page was last updated on 22 December 2026. Please contact the eVisa team to verify the latest information.</p></div></aside></article></main>
 
     <!-- Morocco eVisa: Disqus comments (separate discussion on every HTML page) -->
     <section class="morocco-disqus-section" aria-labelledby="morocco-disqus-title">
