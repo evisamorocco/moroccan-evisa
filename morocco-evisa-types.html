@@ -1,3 +1,4 @@
+HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -384,7 +385,8 @@
       border-bottom: 5px solid var(--tan-bar);
       position: relative;
     }
-    .inner-banner-copy {      border-left: 4px solid var(--tan-bar);
+    .inner-banner-copy {
+      border-left: 4px solid var(--tan-bar);
       padding-left: clamp(14px, 2vw, 22px);
     }
     .inner-page-banner h1 {
@@ -414,9 +416,12 @@
       padding: clamp(20px, 3vw, 32px);
       box-shadow: var(--shadow-soft);
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 450px;
+      grid-template-columns: minmax(0, 1fr) 486px;
       column-gap: 28px;
       align-items: center;
+    }
+    .section-card-box--text-only {
+      display: block;
     }
     .section-card-box > h2:first-child {
       grid-column: 1 / -1;
@@ -435,6 +440,21 @@
       min-width: 0;
     }
     .section-copy-wrap p:last-child {
+      margin-bottom: 0;
+    }
+    .doc-two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 12px;
+    }
+    .doc-col-box {
+      background: var(--tan-soft);
+      border: 1px solid var(--border-rule);
+      border-radius: 8px;
+      padding: 16px 18px;
+    }
+    .doc-col-box p:last-child {
       margin-bottom: 0;
     }
     .lead-intro {
@@ -855,6 +875,9 @@
       .benefits-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
+      .doc-two-col {
+        grid-template-columns: 1fr;
+      }
     }
     @media (max-width: 900px) {
       .nav-inline-list {
@@ -910,11 +933,11 @@
         height: 32px;
       }
     }
-  
+
     header, main, footer, header :not(:is(h1, h2, h3, h4, h5, h6, h1 *, h2 *, h3 *, h4 *, h5 *, h6 *)), main :not(:is(h1, h2, h3, h4, h5, h6, h1 *, h2 *, h3 *, h4 *, h5 *, h6 *)), footer :not(:is(h1, h2, h3, h4, h5, h6, h1 *, h2 *, h3 *, h4 *, h5 *, h6 *)) {
       font-size: 18px !important;
     }
-  
+
     /* Morocco eVisa: dedicated Disqus comments section */
     .morocco-disqus-section {
       padding: clamp(28px, 5vw, 56px) 16px;
@@ -982,10 +1005,10 @@
         <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
           <ul class="nav-inline-list" id="nav-inline-list">
             <li class="nav-item" data-nav-index="0"><a href="index.html" class="nav-link">Home</a></li>
-              <li class="nav-item" data-nav-index="1"><a href="morocco-tourist-evisa.html" class="nav-link">Get Morocco Tourist eVisa</a></li>
-              <li class="nav-item" data-nav-index="2"><a href="morocco-business-evisa.html" class="nav-link">Apply for Morocco Business eVisa</a></li>
-              <li class="nav-item" data-nav-index="3"><a href="morocco-evisa-requirements.html" class="nav-link">Check Morocco eVisa Documents</a></li>
-              <li class="nav-item" data-nav-index="4"><a href="morocco-evisa-policy.html" class="nav-link">Check Morocco eVisa Eligibility</a></li>
+            <li class="nav-item" data-nav-index="1"><a href="morocco-tourist-evisa.html" class="nav-link">Get Morocco Tourist eVisa</a></li>
+            <li class="nav-item" data-nav-index="2"><a href="morocco-business-evisa.html" class="nav-link">Apply for Morocco Business eVisa</a></li>
+            <li class="nav-item" data-nav-index="3"><a href="morocco-evisa-requirements.html" class="nav-link">Check Morocco eVisa Documents</a></li>
+            <li class="nav-item" data-nav-index="4"><a href="morocco-evisa-policy.html" class="nav-link">Check Morocco eVisa Eligibility</a></li>
           </ul>
           <button type="button" class="nav-toggle-btn" id="nav-toggle-btn" aria-expanded="false" aria-controls="nav-overflow-panel" aria-label="Toggle navigation menu">
             <svg class="icon-hamburger" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -1015,97 +1038,92 @@
           </div>
         </section>
 
-      <section class="content-section">
-        <div class="container-inner content-clearfix">
-          <div class="section-card-box">
-            <h2>Types of Morocco eVisa</h2>
-            <div class="section-copy-wrap">
-              <p>Morocco has different visa options, so explore the different Morocco eVisa types and find out which one is most suitable for your trip plan.</p>
-              <p>Not everyone visits Morocco for the same reason. You can choose from 2 types of Morocco eVisa depending on why you are going to Morocco.</p>
-              <h3>Morocco Tourist eVisa</h3>
-              <p>If you are travelling to Morocco to celebrate holidays, then a tourist eVisa is a suitable option for you. This option is best for those who want to discover the popular attractions and spend time with family and friends.</p>
-              <h3>Morocco Business eVisa</h3>
-              <p>Business eVisa is suitable for those who want to attend business meetings, conferences or explore new business opportunities during their stay in Morocco.</p>
-              <p>There are many things that you can discover in Morocco during your holiday or business trip. If you like mountains, scenic views and adventure then include Morocco's mountain regions in your travel plan. Here are some popular spots in Morocco.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section">
-        <div class="container-inner content-clearfix">
-          <div class="section-card-box">
-            <h2>High Atlas Mountains</h2>
-            <picture class="wrapped-image">
-              <source srcset="https://moroccan-visa.com/images/high-atlas-mountains-views.webp" type="image/webp">
-              <img src="https://moroccan-visa.com/images/high-atlas-mountains-views.jpg" alt="High Atlas Mountains Views" title="High Atlas Mountains Views" width="486" height="417" style="height:auto;width:100%;" loading="lazy" class="cstm-rds">
-            </picture>
-            <div class="section-copy-wrap">
-              <p>This is one of the most popular places in Morocco, known for hiking and trekking. These mountains are spread across the country, where you will find a mix of high peaks, green valleys, rocky trails and traditional mountain villages.</p>
-              <p>People can enjoy short walks through the countryside or plan a long trek through the mountains. It is also home to Mount Toubkal, which attracts hikers who like challenging adventures.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section">
-        <div class="container-inner content-clearfix">
-          <div class="section-card-box">
-            <h2>Mount Toubkal</h2>
-            <picture class="wrapped-image">
-              <source srcset="https://moroccan-visa.com/images/people-climbing-mount-toubkal.webp" type="image/webp">
-              <img src="https://moroccan-visa.com/images/people-climbing-mount-toubkal.jpg" alt="People climbing Mount Toubkal" title="People climbing Mount Toubkal" width="486" height="417" style="height:auto;width:100%;" loading="lazy" class="cstm-rds">
-            </picture>
-            <div class="section-copy-wrap">
-              <p>This is one of the most exciting hiking destinations for those travellers who like adventure and challenging hikes. This is the highest mountain in North Africa, with a height of 4,167 metres. Here, the trek experience is usually for 2 - 3 days that starts from Imlil village.</p>
-              <p>Along the way, travellers need to spend a night at a mountain refuge. During the climb, you come across rocky paths but once you reach the summit, you get to see the views of the surrounding Atlas Mountains.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section">
-        <div class="container-inner content-clearfix">
-          <div class="section-card-box">
-            <h2>Imlil</h2>
-            <picture class="wrapped-image">
-              <source srcset="https://moroccan-visa.com/images/traditional-hillside-villages-of-imlil.webp" type="image/webp">
-              <img src="https://moroccan-visa.com/images/traditional-hillside-villages-of-imlil.jpg" alt="Traditional hillside villages of Imlil" title="Traditional hillside villages of Imlil" width="486" height="417" style="height:auto;width:100%;" loading="lazy" class="cstm-rds">
-            </picture>
-            <div class="section-copy-wrap">
-              <p>It is a popular starting point for hiking trips located in the High Atlas Mountains. This village is surrounded by mountain slopes, terraced fields and traditional settlements.</p>
-              <p>To enjoy the beauty of this area you can take a short walk, explore mountain scenery and spend a night at the guesthouse. This is a lovely place for those travellers who want to experience mountain life at a slower pace.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section">
-        <div class="container-inner content-clearfix">
-          <div class="section-card-box">
-            <h2>Ourika valley</h2>
-            <picture class="wrapped-image">
-              <source srcset="https://moroccan-visa.com/images/scenic-ourika-valley-with-flowing-river.webp" type="image/webp">
-              <img src="https://moroccan-visa.com/images/scenic-ourika-valley-with-flowing-river.jpg" alt="Scenic Ourika Valley with flowing river" title="Scenic Ourika Valley with flowing river" width="486" height="417" style="height:auto;width:100%;" loading="lazy" class="cstm-rds">
-            </picture>
-            <div class="section-copy-wrap">
-              <p>Ourika Valley is a popular mountain destination for those who are travelling to Marrakech. It is known for its green surroundings, rivers, villages and Atlas Mountains views.</p>
-              <p>This is a good option for travellers who want to enjoy a mountain trek without planning a multi day trek.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section">
-        <div class="container-inner content-clearfix">
-          <div class="section-card-box">
-            <div class="section-copy-wrap">
+        <section class="content-section">
+          <div class="container-inner content-clearfix">
+            <div class="section-card-box section-card-box--text-only">
               <p>Content Disclaimer: This page was last updated on 23 December 2026. Please contact the eVisa team to verify the latest information.</p>
+              <p>Morocco has different visa options, so explore the different Morocco eVisa types and find out which one is most suitable for your trip plan.</p>
+              <h2>Types of Morocco eVisa</h2>
+              <p>Not everyone visits Morocco for the same reason. You can choose from 2 types of Morocco eVisa depending on why you are going to Morocco.</p>
+              <div class="doc-two-col">
+                <div class="doc-col-box">
+                  <h3><strong>Morocco Tourist eVisa</strong></h3>
+                  <p>If you are travelling to Morocco to celebrate holidays, then a tourist eVisa is a suitable option for you.</p>
+                  <p>This option is best for those who want to discover the popular attractions and spend time with family and friends.</p>
+                </div>
+                <div class="doc-col-box">
+                  <h3><strong>Morocco Business eVisa</strong></h3>
+                  <p>Business eVisa is suitable for those who want to attend business meetings, conferences or explore new business opportunities during their stay in Morocco.</p>
+                </div>
+              </div>
+              <p class="regional-heading">There are many things that you can discover in Morocco during your holiday or business trip. If you like mountains, scenic views and adventure then include Morocco's mountain regions in your travel plan. Here are some popular spots in Morocco.</p>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
+        <section class="content-section">
+          <div class="container-inner content-clearfix">
+            <div class="section-card-box">
+              <h2><strong>High Atlas Mountains</strong></h2>
+              <picture class="wrapped-image">
+                <source srcset="https://moroccan-visa.com/images/high-atlas-mountains-views.webp" type="image/webp">
+                <img src="https://moroccan-visa.com/images/high-atlas-mountains-views.jpg" alt="High Atlas Mountains Views" title="High Atlas Mountains Views" width="486" height="417" style="height:auto;width:100%;" loading="lazy" class="cstm-rds">
+              </picture>
+              <div class="section-copy-wrap">
+                <p>This is one of the most popular places in Morocco, known for hiking and trekking. These mountains are spread across the country, where you will find a mix of high peaks, green valleys, rocky trails and traditional mountain villages.</p>
+                <p>People can enjoy short walks through the countryside or plan a long trek through the mountains. It is also home to Mount Toubkal, which attracts hikers who like challenging adventures.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="container-inner content-clearfix">
+            <div class="section-card-box">
+              <h2><strong>Mount Toubkal</strong></h2>
+              <picture class="wrapped-image">
+                <source srcset="https://moroccan-visa.com/images/people-climbing-mount-toubkal.webp" type="image/webp">
+                <img src="https://moroccan-visa.com/images/people-climbing-mount-toubkal.jpg" alt="People climbing Mount Toubkal" title="People climbing Mount Toubkal" width="486" height="417" style="height:auto;width:100%;" loading="lazy" class="cstm-rds">
+              </picture>
+              <div class="section-copy-wrap">
+                <p>This is one of the most exciting hiking destinations for those travellers who like adventure and challenging hikes. This is the highest mountain in North Africa, with a height of 4,167 metres. Here, the trek experience is usually for 2 - 3 days that starts from Imlil village.</p>
+                <p>Along the way, travellers need to spend a night at a mountain refuge. During the climb, you come across rocky paths but once you reach the summit, you get to see the views of the surrounding Atlas Mountains.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="container-inner content-clearfix">
+            <div class="section-card-box">
+              <h2><strong>Imlil</strong></h2>
+              <picture class="wrapped-image">
+                <source srcset="https://moroccan-visa.com/images/traditional-hillside-villages-of-imlil.webp" type="image/webp">
+                <img src="https://moroccan-visa.com/images/traditional-hillside-villages-of-imlil.jpg" alt="Traditional hillside villages of Imlil" title="Traditional hillside villages of Imlil" width="486" height="417" style="height:auto;width:100%;" loading="lazy" class="cstm-rds">
+              </picture>
+              <div class="section-copy-wrap">
+                <p>It is a popular starting point for hiking trips located in the High Atlas Mountains. This village is surrounded by mountain slopes, terraced fields and traditional settlements.</p>
+                <p>To enjoy the beauty of this area you can take a short walk, explore mountain scenery and spend a night at the guesthouse. This is a lovely place for those travellers who want to experience mountain life at a slower pace.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="container-inner content-clearfix">
+            <div class="section-card-box">
+              <h2><strong>Ourika valley</strong></h2>
+              <picture class="wrapped-image">
+                <source srcset="https://moroccan-visa.com/images/scenic-ourika-valley-with-flowing-river.webp" type="image/webp">
+                <img src="https://moroccan-visa.com/images/scenic-ourika-valley-with-flowing-river.jpg" alt="Scenic Ourika Valley with flowing river" title="Scenic Ourika Valley with flowing river" width="486" height="417" style="height:auto;width:100%;" loading="lazy" class="cstm-rds">
+              </picture>
+              <div class="section-copy-wrap">
+                <p>Ourika Valley is a popular mountain destination for those who are travelling to Marrakech. It is known for its green surroundings, rivers, villages and Atlas Mountains views.</p>
+                <p>This is a good option for travellers who want to enjoy a mountain trek without planning a multi day trek.</p>
+              </div>
+            </div>
+          </div>
+        </section>
       </article>
     </main>
 
