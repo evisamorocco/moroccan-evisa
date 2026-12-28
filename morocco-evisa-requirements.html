@@ -1010,14 +1010,14 @@
   
     /* Separate the city overview and desert content into balanced responsive sections. */
     .doc-morocco-overview,.doc-morocco-desert { display:grid; align-items:center; gap:clamp(18px,3vw,30px); }
-    .doc-morocco-overview { grid-template-columns:minmax(0,1fr) minmax(0,600px); }
+    .doc-morocco-overview { grid-template-columns:minmax(0,1fr); gap:18px; }
     .doc-morocco-desert { grid-template-columns:minmax(0,1fr) minmax(0,500px); }
     .doc-morocco-city-images { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; min-width:0; }
     .doc-morocco-city-images .doc-picture img { aspect-ratio:3/2; object-fit:cover; }
     .doc-morocco-overview .doc-intro-copy,.doc-morocco-desert .doc-intro-copy { min-width:0; }
     @media (max-width:900px) {
       .doc-morocco-overview,.doc-morocco-desert { grid-template-columns:minmax(0,1fr); }
-      .doc-morocco-city-images { width:100%; max-width:720px; margin:0 auto; }
+      .doc-morocco-city-images { width:100%; margin:0; }
       .doc-morocco-desert > .doc-picture { width:100%; max-width:500px; margin:0 auto; }
     }
     @media (max-width:600px) {
@@ -1094,13 +1094,13 @@
     <div class="section-card-box doc-content-card">
       <h2 data-doc="1"><strong>A Little about Morocco</strong></h2>
       <div class="doc-morocco-overview">
-        <div class="doc-intro-copy">
-          <p data-doc="1">Morocco is located in north africa with the atlantic ocean on one side and the Mediterranean Sea on the other side of north.</p>
-          <p data-doc="1">This country is known for its beautiful colours, historic cities, mountain villages and vast desert landscapes.</p>
-        </div>
         <div class="doc-morocco-city-images">
           <picture class="doc-picture"><source srcset="https://moroccan-visa.com/images/blue-painted-streets-of-chefchaouen.webp" type="image/webp" /><img src="https://moroccan-visa.com/images/blue-painted-streets-of-chefchaouen.jpg" alt="Blue-painted streets of Chefchaouen." title="Blue-painted streets of Chefchaouen." width="1536" height="1022" loading="lazy" decoding="async" /></picture>
           <picture class="doc-picture"><source srcset="https://moroccan-visa.com/images/historic-red-buildings-of-marrakech.webp" type="image/webp" /><img src="https://moroccan-visa.com/images/historic-red-buildings-of-marrakech.jpg" alt="Historic red buildings of Marrakech." title="Historic red buildings of Marrakech." width="1440" height="1080" loading="lazy" decoding="async" /></picture>
+        </div>
+        <div class="doc-intro-copy">
+          <p data-doc="1">Morocco is located in north africa with the atlantic ocean on one side and the Mediterranean Sea on the other side of north.</p>
+          <p data-doc="1">This country is known for its beautiful colours, historic cities, mountain villages and vast desert landscapes.</p>
         </div>
       </div>
     </div>
